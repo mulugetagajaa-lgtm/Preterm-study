@@ -3,7 +3,6 @@
 Code accompanying the manuscript "Machine and deep learning for perinatal death among Ethiopian preterm births: temporal and external validation and undocumented birth weight".
 
 ## Contents
-- `analysis_code/revised_analysis_pipeline_v7_executed.ipynb` - the executed notebook (outputs included) that produced the reported results (full run, QUICK_RUN = False).
 - `analysis_code/revised_analysis_pipeline_v7.ipynb` - the complete analysis (one cell, run top to bottom). Produces every table, figure and the reference predictions reported in the manuscript.
 - `Supplementary_Table_Index.csv` - maps each supplementary table file to the manuscript table and to the comment it answers.
 - `.zenodo.json` - deposit metadata (edit author names before publishing).
