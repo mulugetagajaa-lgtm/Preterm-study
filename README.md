@@ -5,7 +5,7 @@ Code accompanying the manuscript "Machine and deep learning for perinatal death 
 ## Contents
 - `analysis_code/revised_analysis_pipeline_v7.ipynb` - the complete analysis (one cell, run top to bottom). Produces every table, figure and the reference predictions reported in the manuscript.
 - `Supplementary_Table_Index.csv` - maps each supplementary table file to the manuscript table and to the comment it answers.
-- `.zenodo.json` - deposit metadata (edit author names before publishing).
+- `.zenodo.json`.
 
 ## Data
 The input file (`perin.csv`, 8,072 records, 22 fields) contains individual-level health data and cannot be shared openly. It is available from the corresponding author on reasonable request. The notebook expects the file in the Colab file panel (spaces or " (1)" in the file name are tolerated).
